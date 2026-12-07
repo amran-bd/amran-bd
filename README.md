@@ -18,7 +18,7 @@ Currently exploring and building with **AI Engineering, Agentic AI, RAG, MCP, an
 ## 🚀 Core Expertise
 
 - **Technical Leadership:** Technical strategy, architecture decisions, engineering standards, mentoring, code reviews, and cross-functional collaboration.
-- **Software Architecture:** Domain-Driven Design (DDD), Microservices, Event-Driven Architecture, Distributed Systems, and API Design.
+- **Software Architecture:** Domain-Driven Design (DDD), Microservices, Event-Driven Architecture, Spec-Driven-Development, Distributed Systems, and API Design.
 - **Modern Java Engineering:** Java 8–25, Spring Boot, Spring Cloud, Spring Security, Reactive Programming, and Virtual Threads.
 - **AI Engineering:** LLM Integration, RAG, AI Agents, Tool Calling, MCP, Spring AI, and LangChain4j.
 - **Cloud-Native Engineering:** AWS, GCP, Docker, Kubernetes, Serverless, CI/CD, and cloud-native application development.
